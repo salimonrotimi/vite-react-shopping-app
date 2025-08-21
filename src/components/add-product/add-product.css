@@ -1,0 +1,152 @@
+.add-product-container {
+    box-sizing: border-box;
+    width: 60%;
+    padding: 30px 40px;
+    border-radius: 8px;
+    background-color: white
+}
+
+.add-product-container h2 {
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+.addproduct-field div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.addproduct-field div label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.addproduct-field div input {
+    height: 40px;
+    padding: 5px 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: rgb(227, 227, 227);
+    font-size: 0.9rem;
+}
+
+.addproduct-price {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+}
+
+.addproduct-actual-price,
+.addproduct-promo-price {
+    flex: 1;
+}
+
+.select {
+    margin-top: -20px;
+}
+
+.select-product {
+    height: 48px;
+    padding: 0 5px;
+    border-radius: 6px;
+    border: 2px solid rgb(171, 171, 171);
+}
+
+.thumbnail-image {
+    width: 160px;
+    height: 180px;
+    border-radius: 6px;
+    background-color: rgb(216, 216, 216);
+}
+
+.addproduct-btn {
+    height: 48px;
+    padding: 0 5px;
+    border-radius: 6px;
+    border: 2px solid rgb(171, 171, 171);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+@media(max-width: 1280px) {
+    .add-product-container {
+        width: 65%;
+    }
+    .addproduct-price {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+@media(max-width: 1024px) {
+    .add-product-container {
+        width: 70%;
+    }
+    .add-product-container h2 {
+        font-size: 1.4rem;
+    }
+}
+
+@media(max-width: 900px) {
+    .add-product-container {
+        width: 75%;
+    }
+}
+
+@media(max-width: 780px) {
+    .add-product-container {
+        width: 80%;
+    }
+    .add-product-container h2 {
+        font-size: 1.2rem;
+    }
+    .add-product-container h2 {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+    .addproduct-field div label {
+        font-size: 0.8rem;
+        margin-bottom: 1px;
+    }
+    .addproduct-field div input {
+        height: 38px;
+    }
+    .thumbnail-image {
+        width: 130px;
+        height: 150px;
+    }
+    .select-product,
+    .addproduct-btn {
+        height: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .add-product-container {
+        width: 96%;
+    }
+    .add-product-container h2 {
+        font-size: 1.1rem;
+    }
+    .addproduct-field div input {
+        height: 36px;
+    }
+    .thumbnail-image {
+        width: 100px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 440px) {
+    .add-product-container {
+        width: 100%;
+    }
+    .thumbnail-image {
+        width: 80px;
+        height: 100px;
+    }
+}

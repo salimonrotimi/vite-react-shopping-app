@@ -1,0 +1,28 @@
+.admin {
+    display: flex;
+    gap: 30px;
+}
+
+.routes {
+    flex: 2;
+    padding: 30px 0 0;
+}
+
+@media (max-width: 600px) {
+    .admin {
+        gap: 20px;
+    }
+    .routes {
+        padding: 20px 0 0;
+    }
+}
+
+@media (max-width: 440px) {
+    .admin {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .routes {
+        padding: 0 8px;
+    }
+}

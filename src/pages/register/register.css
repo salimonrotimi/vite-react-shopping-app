@@ -1,0 +1,173 @@
+.register {
+    padding: 100px 20px;
+    background: linear-gradient(90deg, rgb(102, 132, 169) 100%, rgb(102, 132, 169) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-container {
+    padding: 30px 40px 28px;
+    /* top left-right bottom */
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.register-container h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.register-fields {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.register-fields p {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.register-fields p label {
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.register-fields p input {
+    padding: 0 10px;
+    font-size: 1.2rem;
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: #e9e8e8;
+}
+
+.register-fields .agree-terms {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+    font-size: 1.1rem;
+}
+
+.register-fields .agree-terms input {
+    width: 20px;
+    height: 20px;
+}
+
+.register-fields p button {
+    width: 40%;
+    padding: 0 10px;
+    background-color: #ff3131;
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 800;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+}
+
+.register-fields p button:disabled {
+    background-color: #e5e5e5;
+}
+
+.btn-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* MEDIA QUERIES FOR MAX-WIDTH 1280px, 1024px, 780px, 600px, and 440px */
+
+@media (max-width: 1280px) {
+    .register-container {
+        width: 60%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .register-container {
+        width: 70%;
+    }
+}
+
+@media (max-width: 780px) {
+    .register-container {
+        width: 80%;
+    }
+    .register-container h2 {
+        font-size: 1.8rem;
+    }
+    .register-fields p label {
+        margin-top: 8px;
+        font-size: 1.3rem;
+    }
+    .register-fields p input {
+        font-size: 1.2rem;
+    }
+    .register-fields .agree-terms input {
+        width: 17px;
+        height: 17px;
+    }
+    .register-fields .agree-terms {
+        font-size: 1rem;
+    }
+    .register-fields p button {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .register-container {
+        width: 90%;
+    }
+    .register-container h2 {
+        font-size: 1.5rem;
+    }
+    .register-fields p {
+        gap: 5px;
+    }
+    .register-fields p label {
+        margin-top: 8px;
+        font-size: 1rem;
+    }
+    .register-fields p input {
+        font-size: 1rem;
+    }
+    .register-fields .agree-terms input {
+        width: 15px;
+        height: 15px;
+    }
+    .register-fields .agree-terms {
+        margin: 15px 0;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 440px) {
+    .register-container {
+        padding: 24px 28px 22px;
+        width: 94%;
+    }
+    .instruction {
+        font-size: 0.95rem;
+    }
+    .register-fields p input {
+        width: 90%;
+        font-size: 1rem;
+    }
+    .register-fields p button {
+        width: 60%;
+        font-size: 1rem;
+    }
+}
