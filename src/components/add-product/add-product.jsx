@@ -134,10 +134,6 @@ function AddProduct() {
 
     // Destructured on the needed field from productDetails
     const {product_id, product_title, old_price, new_price, category} = productDetails;
-
-    if(!imageFile){
-        setImageFile(productDetails.product_image);
-    }
     
     //using content-type "multipart/form-data" for "FormData". It is set by default by the browser
     // create a new form with FormData() and append "fieldnames" and "values" for each input field
