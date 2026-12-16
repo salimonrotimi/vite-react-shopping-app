@@ -1,5 +1,4 @@
 import React, { createContext, useState, useEffect, useCallback } from 'react'
-import { Navigate } from 'react-router-dom';
 
 // create the LoginRegContext
 const LoginRegContext = createContext(null);

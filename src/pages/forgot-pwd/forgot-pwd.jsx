@@ -1,7 +1,7 @@
 import React, {useState, useContext} from 'react';
 import './forgot-pwd.css';
 import { LoginRegContext } from '../../context/loginreg-context';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { inputSanitizer } from '../../utils-security/input-security';
 import { validateFormPassword } from '../../utils-security/form-validator';
 import toast from "react-hot-toast"; // install with npm, add the "Toaster" component and its properties
@@ -11,6 +11,7 @@ import toast from "react-hot-toast"; // install with npm, add the "Toaster" comp
 
 function ForgotPassword() {
   
+  const [searchParams] = useSearchParams();
   const navigateTo = useNavigate();
   const { updatePassword } = useContext(LoginRegContext);
   const [formField, setFormField] = useState({
@@ -18,6 +19,10 @@ function ForgotPassword() {
     password: "",
     confirm_password: "",
   });  
+
+  const pId = searchParams.get('pid');
+  const isLogin = searchParams.get('isLogin');
+  toast.error(`Pid: ${pId}, is logged in: ${isLogin}`)
 
   const handleChange = (event) => {
       const {name, value} = event.target;

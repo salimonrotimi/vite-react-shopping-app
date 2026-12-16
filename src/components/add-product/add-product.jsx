@@ -5,11 +5,10 @@ import upload_icon from '../../assets/upload-area.png'
 
 
 function AddProduct() {
-  
   const viteApiUrl = import.meta.env.VITE_API_URL;
   const navigateTo = useNavigate();
   // useParams() extracts the id value passed through the <Link> in the list-product.jsx file
-  const {itemId} = useParams()   // "itemId" is declared in the <Route> tag in Admin.jsx file 
+  const {itemId} = useParams()   // "itemId" is declared in the <Route> tag in admin.jsx file 
   const itemIdNum = Number(itemId)  // converts "itemId" from string to a number for ternary operations
   
   const [imageFile, setImageFile] = useState(null); // state change for the file field during upoload
@@ -35,7 +34,7 @@ function AddProduct() {
         });
         // OR simply use the fetch() function without setting the "method" and "headers" as it is 
         // "GET" and "json" by default i.e. 
-        // const response = await fetch(`${viteApiUrl}/api/product/${itemId}`, {credentials: 'include'});
+        // const response = await fetch(`${viteApiUrl}/api/product/${itemId}`);
 
         if(!response.ok){
             throw new Error(`Error status: ${response.status}`);
@@ -67,7 +66,7 @@ function AddProduct() {
   const handleChange = (event) => {
     setProductDetails({...productDetails, [event.target.name]: event.target.value})
   }
-  // OR each <input/> firld can be changed separately by adding "onChange" to each input field e.g.
+  // OR each <input/> field can be changed separately by adding "onChange" to each input field e.g.
   // <input onChange={event => setProductTitleField(event.target.value)} />
 
   // ADD PRODUCT
@@ -81,8 +80,8 @@ function AddProduct() {
         alert('Please fill all fields to continue.')
     }    
 
-    //using content-type "multipart/form-data" for "FormData". It is set by default by the browser
-    // create a new form with FormData() and append "fieldnames" and "values" for each input field
+    // Using content-type "multipart/form-data" for "FormData". It is set by default by the browser.
+    // Create a new form with FormData() and append "fieldnames" and "values" for each input field
     const formData = new FormData();    // used since the form contains image file and text inputs
     // use "JSON.stringify()" or "URLSearchParams()" for ordinary text inputs.
     formData.append('product_title', product_title);
@@ -137,7 +136,7 @@ function AddProduct() {
     const {product_id, product_title, old_price, new_price, category} = productDetails;
 
     if(!imageFile){
-        alert('Please re-upload or change image to continue.');
+        setImageFile(productDetails.product_image);
     }
     
     //using content-type "multipart/form-data" for "FormData". It is set by default by the browser
@@ -169,7 +168,6 @@ function AddProduct() {
         const data = await response.json();
 
         if(data.success){
-            console.log(data);
             alert(`${data.message}. File update size: ${data.original_size}. Processed size: ${data.processed_size}.`);
             navigateTo('/admin/listproduct', {replace: true});
         }else{

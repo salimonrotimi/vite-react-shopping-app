@@ -7,7 +7,9 @@ import ListProduct from '../../components/list-product/list-product'
 import Register from '../register/register'
 
 
-
+// Path ":itemId" inside path "/addproduct" matches paths such as "/addproduct/3", "/addproduct/86",
+// etc. The path ":itemId" is also destructured from useParams() function i.e. {itemId}=useParams().
+// in components that need it. In server side such as "express", the path is specified as "/:id"
 function Admin() {
   return (
     <div className='admin'>

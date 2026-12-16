@@ -1,8 +1,14 @@
 // The ADMIN panel is created with "Vite" so as to be able to use a different localhost server port.
 // It is created by changing directory to the "admin" folder path on the terminal and then:
 // 1. Run "npm create vite@latest ."
-// 2. Select "React" as the preferred framework and "JavaScript" as the preferred language 
+// 2. Select "React" as the preferred framework and "JavaScript" as the preferred language variant
 // 3. Run "npm install" to install all the dependencies.
+// 4. Run "npm run dev" to start the project
+
+// OR 
+// 1. Run "npx create-vite ."
+// 2. Select "React" as the preferred framework and "JavaScript" as the preferred language variant
+// 3. Type "yes" under the section  "Install with npm and start now"
 // 4. Run "npm run dev" to start the project
 
 import React from 'react'

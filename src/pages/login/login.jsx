@@ -105,7 +105,7 @@ function Login() {
           <div className='center-text'>
             <div>Forget Password?
               <span className='center-login'>
-                <Link to='/forgot-password' style={{color: "red", textDecoration: "none"}}>Click here</Link>
+                <Link to='/forgot-password?pid=forget%20pwd&isLogin=false' style={{color: "red", textDecoration: "none"}}>Click here</Link>
               </span>
             </div>            
           </div>
